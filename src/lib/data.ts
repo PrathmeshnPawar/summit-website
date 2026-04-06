@@ -825,7 +825,7 @@ export const DAYS: DayTab[] = [
 
 export const ABOUT_STATS: AboutStat[] = [
   { n: "28+", l: "Years in Markets" },
-  { n: "₹12,000Cr", l: "Assets Advisory" },
+  { n: "\u20B912,000Cr", l: "Assets Advisory" },
   { n: "1M+", l: "Retail Clients" },
   { n: "500+", l: "Research Coverage" },
 ];

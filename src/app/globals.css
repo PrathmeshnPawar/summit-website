@@ -19,9 +19,8 @@
   --text2: #3d5442;
   --muted: #7a9e82;
   --border:  #d6ebd9;
-  --border2: rgba(52, 179, 80, 0.15);
-  --font-display: 'Futura PT', sans-serif;
-  --font-body:    'Futura PT', sans-serif;
+  --border2: rgb "Futura PT", "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-body:    "Futura PT", "Inter", "Segoe UI", system-ui, sans-serif;
   --r:      6px;
   --shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
 }
@@ -309,4 +308,14 @@ body {
   to {
     transform: translateX(-50%);
   }
+}
+
+/* Hide scrollbar but keep scrolling */
+.pill-scroll {
+  scrollbar-width: none;      /* Firefox */
+  -ms-overflow-style: none;   /* IE / Edge */
+}
+
+.pill-scroll::-webkit-scrollbar {
+  display: none;              /* Chrome / Safari */
 }

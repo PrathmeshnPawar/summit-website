@@ -1,6 +1,6 @@
 "use client";
 
-import { ReactNode } from "react";
+import { JSX, ReactNode } from "react";
 import { useScrollReveal } from "@/lib/hooks";
 import type { RevealDirection } from "@/lib/types";
 

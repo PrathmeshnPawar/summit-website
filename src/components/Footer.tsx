@@ -6,6 +6,7 @@ import LogoMark from "./LogoMark";
 import { JSX } from "react";
 import { Linkedin, Instagram, Youtube, X, Facebook } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import Image from "next/image";
 
 const COLUMNS: FooterColumn[] = [
   {
@@ -33,8 +34,8 @@ const COLUMNS: FooterColumn[] = [
       { href: "tel:02267114871", l: "022-67114871" },
       { href: "tel:+919920869996", l: "+91-9920869996" },
       {
-        href: "mailto:research@arihantcapital.com",
-        l: "research@arihantcapital.com",
+        href: "mailto:contactus@arihantcapital.com",
+        l: "contactus@arihantcapital.com",
       },
     ],
   },
@@ -77,18 +78,14 @@ export default function Footer(): JSX.Element {
                 marginBottom: 16,
               }}
             >
-              <LogoMark size={40} />
+              
               <div>
-                <div
-                  style={{
-                    fontFamily: "var(--font-display)",
-                    fontSize: 15,
-                    fontWeight: 700,
-                    color: "#fff",
-                  }}
-                >
-                  <span style={{ color: "var(--g1)" }}>Arihant</span>Capital
-                </div>
+                <Image
+                          src="/ACML - Logo - Primary - White - Transaparent.svg"
+                          alt="Arihant Capital Logo"
+                          width={180}
+                          height={60}
+                        />
                 <div
                   style={{
                     fontSize: 9,

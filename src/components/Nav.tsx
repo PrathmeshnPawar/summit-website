@@ -42,10 +42,10 @@ export default function Nav(): JSX.Element {
         }}
       >
         <Image
-          src="/logos/arihant-capital-logo.png"
+          src="/ACML - Logo - Primary - White Bg.svg"
           alt="Arihant Capital Logo"
-          width={160}
-          height={40}
+          width={180}
+          height={60}
         />
       </a>
 

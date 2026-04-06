@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+
 export const metadata: Metadata = {
   title: "Bharat Connect Conference — Rising Stars 2026 | Arihant Capital",
   description:

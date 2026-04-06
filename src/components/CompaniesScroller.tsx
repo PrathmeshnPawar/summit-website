@@ -41,7 +41,7 @@ function LogoChip({ logo }: { logo: string }): JSX.Element {
     >
       {!failed ? (
         <Image
-          src={`/logos/${logo}`}
+          src={`logos/${logo}`}
           alt={name}
           width={120}
           height={40}

@@ -308,24 +308,34 @@ export default function Hero(): JSX.Element {
             </>
           ) : (
             <div
+            
   style={{
     display: "flex",
     flexDirection: "column",
     alignItems: "center",
     gap: 20,
+    textAlign: "center",
   }}
 >
-  <Image
-    src="/Thankyou-card.png"
-    alt="Thankyou Card"
-    width={300}
-    height={450}
+  <div
     style={{
-      display: "block",
+      maxWidth: 400,
+      padding: "30px 24px",
       border: "5px solid #2e7d32",
       borderRadius: "8px",
+      background: "#f6fff6",
+      color: "#1b5e20",
+      fontSize: 18,
+      fontWeight: 500,
+      lineHeight: 1.6,
     }}
-  />
+  >
+    <h2 style={{ marginBottom: 10 }}>Thank you for participating</h2>
+    <p>
+      
+Thank you for participating in 6th edition of our Bharat Connect Conference.
+    </p>
+  </div>
 
   <a
     href="/upcoming-sessions"

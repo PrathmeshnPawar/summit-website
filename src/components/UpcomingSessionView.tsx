@@ -313,35 +313,7 @@ export default function UpcomingSessionsView(): JSX.Element {
   return (
     <div>
       {/* ── Stats strip ── */}
-      <div style={{
-        background: "var(--white)",
-        borderBottom: "1px solid var(--border)",
-        padding: "0 clamp(24px,5vw,80px)",
-      }}>
-        <div style={{
-          maxWidth: 1300, margin: "0 auto",
-          display: "flex", gap: 0,
-          overflowX: "auto",
-        }}>
-          {[
-            { icon: "📅", value: "4", label: "Conference Days" },
-            { icon: "🏢", value: "78+", label: "Companies" },
-            { icon: "🌐", value: "9", label: "Sectors" },
-            { icon: "🟢", value: String(upcoming.length), label: "Upcoming" },
-          ].map(({ icon, value, label }, i) => (
-            <div key={i} style={{
-              padding: "18px 32px",
-              borderRight: "1px solid var(--border)",
-              textAlign: "center",
-              flexShrink: 0,
-            }}>
-              <div style={{ fontSize: 18, marginBottom: 4 }}>{icon}</div>
-              <div style={{ fontFamily: "var(--font-display)", fontSize: 22, fontWeight: 800, color: "var(--g)", lineHeight: 1 }}>{value}</div>
-              <div style={{ fontSize: 11, color: "var(--muted)", textTransform: "uppercase", letterSpacing: "1px", marginTop: 3 }}>{label}</div>
-            </div>
-          ))}
-        </div>
-      </div>
+      
 
       <main style={{ padding: "clamp(40px,5vw,72px) clamp(24px,5vw,80px)", background: "var(--off)" }}>
         <div style={{ maxWidth: 1300, margin: "0 auto" }}>

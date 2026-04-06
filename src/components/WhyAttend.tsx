@@ -61,15 +61,14 @@ function SectorCard({
 
       {/* Company pills */}
       <div
-        style={{
-          flex: 1,
-          overflowY: "auto",
-          maxHeight: PILLS_MAX_H,
-          marginBottom: 14,
-          paddingRight: 2,
-          scrollbarWidth: "thin",
-          scrollbarColor: `${GREEN}40 transparent`,
-        }}
+        className="pill-scroll"
+  style={{
+    flex: 1,
+    overflowY: "auto",
+    maxHeight: PILLS_MAX_H,
+    marginBottom: 14,
+    paddingRight: 2,
+  }}
       >
         <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: 6 }}>
           {sector.companies.map((c: SectorCompany, i: number) => (
@@ -84,6 +83,7 @@ function SectorCard({
                 borderRadius: 16,
                 fontSize: 11,
                 fontWeight: 500,
+                fontFamily:'Futura PT',
                 cursor: "pointer",
                 transition: "background .2s, transform .15s",
                 whiteSpace: "nowrap",
@@ -101,9 +101,9 @@ function SectorCard({
               }}
             >
               {c.name}
-              {c.time && (
+              {/* {c.time && (
                 <span style={{ opacity: 0.55, marginLeft: 4 }}>{c.time}</span>
-              )}
+              )} */}
             </button>
           ))}
         </div>
